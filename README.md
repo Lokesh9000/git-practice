@@ -1,1 +1,1 @@
-"# Git Practice project" 
+"This project is to learn git commits cleanly" 
